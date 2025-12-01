@@ -1,0 +1,367 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+/* Header start */
+
+
+ .header{
+    width: 100%;
+    height: 620px;
+    background-color: rgb(255, 255, 255);
+    position: relative;
+    text-align: center;
+}
+
+.cut-div{
+    width: 100%;
+    height: 620px;
+    clip-path: polygon(-24% -24%,  83% -23%, 30% 124%,0% 100%);
+    background-color: rgb(220, 219, 219);
+    position: absolute;
+   
+}
+.div1{
+    position: absolute;
+    width: 100%;
+    text-align: center;
+}
+   
+
+.logo{
+    padding: 60px 0;
+    font-size: 20px;
+    font-weight: 200;
+    color: blue;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; 
+    
+}
+/* a{
+    color: blue;
+    width: 30px;
+    height: 30px;
+    font-size: 30px;
+   
+} */
+h3{
+    letter-spacing: 6px;
+    font-size: 12px;
+}
+.info{
+    margin-top: 50px;
+}
+.info button{
+    width: 200px;
+    height: 40px;
+    background-color: blue;
+    border-radius: 25px;
+    border: 0;
+    color: rgb(255, 255, 255);
+}
+.info .btn-1{
+    width: 100px;
+    height: 30px;
+}
+.info h2{
+    font-size: 50px;
+    font-weight: 100;
+    color: blue;
+    padding-top: 20px ;
+}
+.info h3{
+    font-size: 45px;
+    font-weight: 900;
+    letter-spacing: 0cap;
+    color: rgb(0, 0, 0);
+    /* padding: 20px 0; */
+}
+.info p{
+    width: 520px;
+    height: 40px;
+   padding: 10px o;
+   margin: 16px auto;
+   text-align: center;
+   justify-content: center;
+}
+.h-btn{
+    margin-top: 20px;
+}
+/* Header end */   
+
+
+/* main start */
+ .main{
+    width: 100%;
+    height: 620px;
+    background-image: url(../public/pho.jpg);
+    background-size: cover;
+    position: relative;
+    text-align: center;
+}
+.cover{
+    width: 100%;
+    height: 620px;
+    background-color: blue;
+    opacity: 0.4;
+    position: absolute;
+
+}
+.cut{
+    width: 100%;
+    height: 620px;
+    clip-path: polygon(68% -31%,  136% -5%, 127% 112%,28% 106%);
+    background-color: rgb(87, 65, 181);
+    /* position: relative; */
+    text-align: right;
+    color: rgb(255, 255, 255);
+  
+
+}
+.about{
+    position: absolute;
+    color: rgb(255, 255, 255);
+    width: 320px;
+    height: 380px;
+    text-align: left;
+    margin-top: 40px;
+    margin-left: 165px;
+ 
+}
+.about h2{
+    font-size: 50px;
+    padding: 5px 5px 15px 0;
+}
+.about .img{
+    width: 300px;
+    height: 270px;
+    background-image: url(../public/download\ \(34\).jpeg);
+    background-size: cover;
+    border-radius: 15px;
+    margin-top: 30px;
+}
+
+.cut-info h2{
+    font-size: 50px;
+    padding-right: 100px;
+
+
+   
+}
+
+.cut-info .cut-p{
+    width: 400px;
+    height: 200px;
+    margin-left: auto;
+    margin-right: 90px;
+    padding-top: 20px;
+
+    
+}
+.cut-info{
+    width: 800px;
+    height: 450px;
+    margin-left: auto;
+    padding-top:130px;
+   
+}
+ .cut-info .cut-btn{
+    width: 200px;
+    height: 50px;
+    background-color: rgb(207, 207, 15);
+    margin-top: 150px;
+    margin-right: 570px;
+    border-radius: 25px;
+    /* font-weight: 900; */
+    border: 0cap;
+ }
+
+ /* second-page */
+ .second-page,.last-page{
+    width: 100%;
+    height: 100%;
+ }
+.page-tiltle h2{
+    font-size: 40px;
+    color: blue;
+    padding: 30px 0 10px 0;
+ }
+.line{
+    width: 150px;
+    height: 3px;
+    background-color: blue;
+    margin: auto;
+  
+ }
+ .card-container{
+    width: 64%;
+    height: 60%;
+    /* background-color: rgb(190, 190, 145); */
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    margin-top: 30px;
+  
+ }
+ .card1,.card2,.card3{
+    width: 280px;
+    height: 378px;
+    background-color: rgb(228, 228, 228);
+    border-radius: 25px;
+    text-align: left;
+  
+ }
+  .card-container h2{
+    padding: 10px 0;
+ }
+ .card2{
+    margin: 0 10px;
+ }
+ .card1-img,.card2-img,.card3-img{
+    width: 100%;
+    height: 260px;
+    background-image: url(../public/download\ \(34\).jpeg);
+    background-size: cover;
+    border-radius: 25px 25px 0px 0px;
+    position: relative;
+    
+ }
+
+ .card1 h2,.card2 h2,.card3 h2{
+    font-size: 20px;
+    padding-left: 15px;
+ }
+ .card1 p,.card2 p,.card3 p{
+    font-size: 12px;
+    padding-left: 15px;
+ }
+ .last-page{
+    background-color: rgb(237, 237, 237);
+ }
+ .last-page h2{
+    padding-bottom: 20px;
+ }
+ .cards-btn{
+    width: 200px;
+    height: 50px;
+    background-color: rgb(207, 207, 15);
+    border-radius: 25px;
+    border: 0;
+    margin: 50px 0;
+    background-color: blue;
+    font-weight: 800;
+    color: rgb(255, 255, 255);
+ }
+ .user-container{
+    width: 59%;
+    height: 62%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    margin-top: 40px;
+
+ }
+.user1,.user2,.user3,.user4{
+    width: 380px;
+    height: 170px;
+    background-color: rgb(255, 255, 255);
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    text-align: left;
+    border-radius: 25px;
+    border: 1px solid blue;
+
+}
+.user2,.user4{
+    margin-left: 17px;
+}
+.user1-img,.user2-img,.user3-img,.user4-img{
+    width: 60px;
+    height: 60px;
+    background-image: url(../public/OIP.webp);
+    background-size: cover;
+    display: inline-block;
+    margin-left: 15px;
+    margin-top: 25px;
+    border-radius: 50%;
+}
+.user1-info{
+    margin-left: -100px;
+}
+.user1-info h2{
+    font-size: 16px;
+    color: blue;
+    padding: 29px 0 10px 0;
+}
+.user1-info p{
+    font-size: 12px;
+
+}
+/* main end */
+.foot-page{
+    width: 100%;
+    height: 500px;
+    background-color: rgb(255, 255, 255);
+    
+}
+.footpage{
+    margin: 10px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ 
+}
+.footpage-info{
+    width: 300px;
+    height: 280px;
+    float: left;
+}
+.footpage-info input,.footpage-info button{
+    display: block;
+}
+.connect-info{
+    width: 300px;
+    height: 200px;
+    float: left;
+    
+}
+.footpage-info input{
+    width: 300px;
+    height: 45px;
+    background-color: rgb(213, 236, 243);
+    border-radius: 25px;
+    border: 0cap;
+    margin: 15px 0;
+    padding: 0 15px;
+    color: black;
+}
+.footpage-info button{
+    height: 45px;
+    width: 150px;
+    margin:auto;
+    border-radius: 25px;
+    border: 1px solid blue;
+
+}
+.connect-info{
+    padding: 20px 0 0 30px;
+    color: blue;
+}
+.connect-info p{
+    text-align: left;
+    padding: 10px;
+    
+}
+.clear{
+    clear: both;
+}
+.colored{
+    width: 100%;
+    height: 130px;
+    background-color: rgb(0, 0, 96);
+}
